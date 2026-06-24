@@ -1,0 +1,6 @@
+{
+  "name": "Maharashtra Forts 3D Explorer",
+  "description": "An interactive 2D map and photorealistic 3D explorer for the historic forts of Maharashtra, complete with narrated hotspots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

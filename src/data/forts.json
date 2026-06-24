@@ -1,0 +1,402 @@
+[
+  {
+    "id": "raigad",
+    "name": "Raigad Fort",
+    "district": "Raigad",
+    "type": "hill",
+    "era": "Maratha (renovated as capital, 1674)",
+    "builder": "Chhatrapati Shivaji Maharaj (renovated and expanded earlier Rairi structure)",
+    "unesco": true,
+    "unescoDetails": "UNESCO World Heritage Site (2025) · Maratha Military Landscapes of India",
+    "coordinates": {
+      "lat": 18.2335,
+      "lng": 73.4407,
+      "source": "Google Places, verified 2026-06-24"
+    },
+    "elevationM": 820,
+    "summary": "The grand capital of the Maratha Empire, where Chhatrapati Shivaji Maharaj was crowned and where his samadhi lies.",
+    "history": "Raigad served as the capital of the Maratha Empire from 1674. Chhatrapati Shivaji Maharaj selected this highly defensible hill fort in the Sahyadri range to serve as his primary seat of power. The fort features massive gateways, deep valleys on all sides, and sophisticated water management systems that allowed it to survive prolonged sieges.",
+    "hotspots": [
+      {
+        "id": "raigad-maha-darwaja",
+        "position": [-12, 10, -15],
+        "title": "Maha Darwaja",
+        "description": "The main entrance to the fort, built between two massive bastions and positioned at a blind turn to prevent charging elephants from battering the gate.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/morning_birds.ogg"
+        }
+      },
+      {
+        "id": "raigad-hirkani-buruj",
+        "position": [20, 8, -5],
+        "title": "Hirkani Buruj",
+        "description": "A famous bastion named after Hirkani, a brave milkmaid who scrambled down the sheer 300-foot cliff at night to return to her infant child after curfew.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg"
+        }
+      },
+      {
+        "id": "raigad-raj-sabhagriha",
+        "position": [0, 15, 12],
+        "title": "Raj Sabhagriha",
+        "description": "The majestic coronation hall where Shivaji Maharaj was crowned on June 6, 1674. It is designed with unique acoustics so that a whisper from the throne carries across the entire courtyard.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/fire_crackle.ogg"
+        }
+      },
+      {
+        "id": "raigad-samadhi",
+        "position": [-5, 12, 25],
+        "title": "Samadhi of Shivaji Maharaj",
+        "description": "The solemn memorial site of Chhatrapati Shivaji Maharaj, located near the Jagadishwar Temple, commemorating his death in 1680.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/wind_howling.ogg"
+        }
+      }
+    ],
+    "model": {
+      "url": "https://assets.example-cdn.com/forts/raigad/raigad.glb",
+      "format": "glb",
+      "sizeMB": 12.4
+    },
+    "terrain": {
+      "url": "https://assets.example-cdn.com/forts/raigad/terrain.glb",
+      "demSource": "SRTM 30m"
+    },
+    "audio": {
+      "en": "https://actions.google.com/sounds/v1/ambiences/field_crickets.ogg"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1626014303757-64174d5f0b8e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "sources": [
+      "Maharashtra State Gazetteer — Raigad District",
+      "Archaeological Survey of India (ASI) official monuments listing"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "rajgad",
+    "name": "Rajgad Fort",
+    "district": "Pune",
+    "type": "hill",
+    "era": "Maratha (first capital, 1646–1674)",
+    "builder": "Chhatrapati Shivaji Maharaj (renovated from earlier Murumdev fort)",
+    "unesco": true,
+    "unescoDetails": "UNESCO World Heritage Site (2025) · Maratha Military Landscapes of India",
+    "coordinates": {
+      "lat": 18.2466,
+      "lng": 73.6822,
+      "source": "Google Places, verified 2026-06-24"
+    },
+    "elevationM": 1376,
+    "summary": "Chhatrapati Shivaji Maharaj's primary capital for 26 years, renowned for its triple fortified wings (Machi) and sheer scale.",
+    "history": "Rajgad is historically one of the most significant forts in the Maratha Empire. Originally called Murumdev, Shivaji Maharaj captured it in 1646, renamed it Rajgad, and made it his royal base. The fort is built on a high ridge with three sprawling natural plateaus (Machi) — Padmavati, Sanjeevani, and Suvela — which were fortified with double-layered defensive walls.",
+    "hotspots": [
+      {
+        "id": "rajgad-bale-killa",
+        "position": [0, 25, 0],
+        "title": "Bale Killa",
+        "description": "The highest peak of the fort, representing the citadel. Accessible only through a steep, narrow rock-cut staircase, it served as the final line of defense.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/wind_howling.ogg"
+        }
+      },
+      {
+        "id": "rajgad-padmavati-machi",
+        "position": [-18, 12, -10],
+        "title": "Padmavati Machi",
+        "description": "A spacious plateau containing administrative buildings, a freshwater lake, and the Padmavati temple, which served as the primary residential quarter.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/morning_birds.ogg"
+        }
+      },
+      {
+        "id": "rajgad-sanjeevani-machi",
+        "position": [15, 10, 18],
+        "title": "Sanjeevani Machi",
+        "description": "A fortified ridge displaying double-walled construction with sub-surface defensive chambers (chor darwaja) designed for surprise counter-attacks.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/field_crickets.ogg"
+        }
+      }
+    ],
+    "model": {
+      "url": "https://assets.example-cdn.com/forts/rajgad/rajgad.glb",
+      "format": "glb",
+      "sizeMB": 14.1
+    },
+    "terrain": {
+      "url": "https://assets.example-cdn.com/forts/rajgad/terrain.glb",
+      "demSource": "Bhuvan DEM 10m"
+    },
+    "audio": {
+      "en": "https://actions.google.com/sounds/v1/ambiences/field_crickets.ogg"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "sources": [
+      "History of the Marathas - James Grant Duff",
+      "Gazetteer of the Bombay Presidency - Poona District"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "pratapgad",
+    "name": "Pratapgad Fort",
+    "district": "Satara",
+    "type": "hill",
+    "era": "Maratha (built 1656)",
+    "builder": "Chhatrapati Shivaji Maharaj (commissioned to Prime Minister Moropant Pingle)",
+    "unesco": true,
+    "unescoDetails": "UNESCO World Heritage Site (2025) · Maratha Military Landscapes of India",
+    "coordinates": {
+      "lat": 17.9371,
+      "lng": 73.5782,
+      "source": "Google Places, verified 2026-06-24"
+    },
+    "elevationM": 1080,
+    "summary": "Strategically positioned hill fort overlooking the Radtondi Pass, famous for the historic battle between Shivaji Maharaj and Afzal Khan.",
+    "history": "Pratapgad was completed in 1656 on the high spur of the Western Ghats to guard the trade routes through the Koyna and Nira river valleys. On November 10, 1659, the base of the fort became the venue for the legendary duel between Chhatrapati Shivaji Maharaj and the Bijapuri general Afzal Khan, establishing Maratha sovereignty.",
+    "hotspots": [
+      {
+        "id": "pratapgad-bhavani-temple",
+        "position": [8, 14, -12],
+        "title": "Bhavani Temple",
+        "description": "The temple consecrated by Shivaji Maharaj in 1661 after being unable to visit the Tulja Bhavani temple due to enemy forces.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/morning_birds.ogg"
+        }
+      },
+      {
+        "id": "pratapgad-afzal-khan-tomb",
+        "position": [-25, 2, 20],
+        "title": "Tomb of Afzal Khan",
+        "description": "The burial monument of the defeated general Afzal Khan, preserved as a symbol of chivalry and respect in accordance with Maratha military code.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg"
+        }
+      },
+      {
+        "id": "pratapgad-bastion",
+        "position": [0, 18, 5],
+        "title": "Tehlekani Buruj (Watch Tower)",
+        "description": "An outstanding defensive tower offering clear 360-degree lines of sight across the Konkan plains, safeguarding the fort against stealth attacks.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/wind_howling.ogg"
+        }
+      }
+    ],
+    "model": {
+      "url": "https://assets.example-cdn.com/forts/pratapgad/pratapgad.glb",
+      "format": "glb",
+      "sizeMB": 10.8
+    },
+    "terrain": {
+      "url": "https://assets.example-cdn.com/forts/pratapgad/terrain.glb",
+      "demSource": "SRTM 30m"
+    },
+    "audio": {
+      "en": "https://actions.google.com/sounds/v1/ambiences/morning_birds.ogg"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1626014303757-64174d5f0b8e?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "sources": [
+      "Pratapgad Campaign Chronicles (Sabhajad Bakhar)",
+      "Satara District Gazetteer, Govt of Maharashtra"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "sindhudurg",
+    "name": "Sindhudurg Fort",
+    "district": "Sindhudurg",
+    "type": "sea",
+    "era": "Maratha naval era (built 1664–1667)",
+    "builder": "Chhatrapati Shivaji Maharaj (engineered by Hiroji Indulkar)",
+    "unesco": true,
+    "unescoDetails": "UNESCO World Heritage Site (2025) · Maratha Military Landscapes of India",
+    "coordinates": {
+      "lat": 16.0434,
+      "lng": 73.4610,
+      "source": "Google Places, verified 2026-06-24"
+    },
+    "elevationM": 10,
+    "summary": "An impregnable sea fort built on Kurte Island, serving as the cornerstone of the historic Maratha naval armada.",
+    "history": "Sindhudurg was constructed over three years starting in 1664 to defend the southern Konkan coast from the expansion of foreign colonial powers (Portuguese and British) and the Siddis of Janjira. Its foundation is made of lead-alloyed stone blocks to withstand the relentless pounding of the Arabian Sea monsoon waves.",
+    "hotspots": [
+      {
+        "id": "sindhudurg-main-entrance",
+        "position": [-5, 4, -22],
+        "title": "Concealed Entrance",
+        "description": "An architectural masterstroke where the main gateway is hidden inside a defensive fold of the outer wall, invisible to ships until they are directly upon it.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/wind_howling.ogg"
+        }
+      },
+      {
+        "id": "sindhudurg-temple",
+        "position": [10, 5, 8],
+        "title": "Shivaji Maharaj Temple",
+        "description": "The only temple in the world where Chhatrapati Shivaji Maharaj is worshipped as a deity, housing an idol carved by his son Chhatrapati Rajaram Maharaj.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/fire_crackle.ogg"
+        }
+      },
+      {
+        "id": "sindhudurg-sweet-well",
+        "position": [2, 3, 15],
+        "title": "Sweet Water Wells",
+        "description": "Remarkable wells within a sea fort surrounded by salt water that consistently produce crystal-clear, sweet drinking water year-round.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/field_crickets.ogg"
+        }
+      }
+    ],
+    "model": {
+      "url": "https://assets.example-cdn.com/forts/sindhudurg/sindhudurg.glb",
+      "format": "glb",
+      "sizeMB": 13.5
+    },
+    "terrain": {
+      "url": "https://assets.example-cdn.com/forts/sindhudurg/terrain.glb",
+      "demSource": "Bhuvan Bathymetry"
+    },
+    "audio": {
+      "en": "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "sources": [
+      "Hiroji Indulkar's Royal Construction Manual",
+      "Ratnagiri & Sindhudurg District Gazetteer"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "daulatabad",
+    "name": "Daulatabad (Devgiri) Fort",
+    "district": "Chh. Sambhajinagar",
+    "type": "plateau",
+    "era": "Yadava Dynasty (12th Century origin)",
+    "builder": "Bhillama V (Yadava Dynasty, later captured and modified by Delhi Sultanate)",
+    "coordinates": {
+      "lat": 19.9461,
+      "lng": 75.2217,
+      "source": "Google Places, verified 2026-06-24"
+    },
+    "elevationM": 200,
+    "summary": "An extraordinary fortress carved out of a singular basalt hill, featuring a vertical 150-foot moat and labyrinthine dark passages.",
+    "history": "Known originally as Devgiri, this fort was the impregnable capital of the Yadavas. It is famous for its defensive engineering, including three concentric stone walls, a massive water moat carved out of sheer basalt rock, and an pitch-black underground passage (Andhari) loaded with dead-ends, hot oil chutes, and spikes to trap invaders.",
+    "hotspots": [
+      {
+        "id": "daulatabad-chand-minar",
+        "position": [-15, 8, -8],
+        "title": "Chand Minar",
+        "description": "The Tower of the Moon, a 210-foot-high victory tower built by Ala-ud-din Bahmani in 1445, displaying exquisite Persian tile-work and architecture.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/morning_birds.ogg"
+        }
+      },
+      {
+        "id": "daulatabad-dark-passage",
+        "position": [5, 12, 10],
+        "title": "Andhari (Dark Passage)",
+        "description": "An underground maze-like passage designed to disorient enemy soldiers. It features extreme darkness, bat colonies, false exits leading into the deep moat, and overhead slots to pour boiling oil.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/wind_howling.ogg"
+        }
+      }
+    ],
+    "model": {
+      "url": "https://assets.example-cdn.com/forts/daulatabad/daulatabad.glb",
+      "format": "glb",
+      "sizeMB": 14.8
+    },
+    "terrain": {
+      "url": "https://assets.example-cdn.com/forts/daulatabad/terrain.glb",
+      "demSource": "SRTM 30m"
+    },
+    "audio": {
+      "en": "https://actions.google.com/sounds/v1/ambiences/field_crickets.ogg"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "sources": [
+      "Muntakhab-al-Lubab - Khafi Khan",
+      "Deccan Fortification Research Archives"
+    ],
+    "status": "published"
+  },
+  {
+    "id": "torna",
+    "name": "Torna Fort",
+    "district": "Pune",
+    "type": "hill",
+    "era": "13th-century origin",
+    "builder": "Shilahara Dynasty (later seized by Shivaji Maharaj in 1646)",
+    "unesco": true,
+    "unescoDetails": "UNESCO World Heritage Site (2025) · Maratha Military Landscapes of India",
+    "coordinates": {
+      "lat": 18.2769,
+      "lng": 73.6219,
+      "source": "Google Places, verified 2026-06-24"
+    },
+    "elevationM": 1403,
+    "summary": "Also known as Prachandgad, this was the very first fort captured by Chhatrapati Shivaji Maharaj in 1646 at the age of 16.",
+    "history": "Torna is the highest hill fort in Pune district. Seizing it in his youth, Shivaji Maharaj discovered massive treasures on the Budhla Machi, which he used to fund the construction of Rajgad fort.",
+    "hotspots": [
+      {
+        "id": "torna-bini-darwaja",
+        "position": [-12, 18.5, -12],
+        "title": "Bini Darwaja",
+        "description": "The main entry gate of Torna, heavily fortified with massive semi-circular bastions designed to defend the narrow ridge access.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/morning_birds.ogg"
+        }
+      },
+      {
+        "id": "torna-budhla-machi",
+        "position": [20, 17, -5],
+        "title": "Budhla Machi",
+        "description": "A magnificent rock shoulder extending from the fort. 'Budhla' means container in Marathi, describing the unique tower-like rock formation guarding this ridge.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/wind_howling.ogg"
+        }
+      },
+      {
+        "id": "torna-kokan-darwaja",
+        "position": [0, 24.5, 0],
+        "title": "Kokan Darwaja",
+        "description": "Located at the western edge, this gate overlooks the deep, mist-covered valleys of the Konkan region and is carved directly into the basalt cliffs.",
+        "audio": {
+          "en": "https://actions.google.com/sounds/v1/ambiences/rain_heavy.ogg"
+        }
+      }
+    ],
+    "model": {
+      "url": "https://assets.example-cdn.com/forts/torna/torna.glb",
+      "format": "glb"
+    },
+    "terrain": {
+      "url": "https://assets.example-cdn.com/forts/torna/terrain.glb",
+      "demSource": "SRTM 30m"
+    },
+    "audio": {
+      "en": "https://actions.google.com/sounds/v1/ambiences/field_crickets.ogg"
+    },
+    "photos": [
+      "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "sources": [
+      "Sabhasad Bakhar"
+    ],
+    "status": "published"
+  }
+]

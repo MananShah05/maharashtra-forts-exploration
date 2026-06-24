@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-laterite: #D48C45;      /* Ochre gold/laterite accent from Immersive UI */
+  --color-basalt: #0F0F0F;        /* Deep black background from Immersive UI */
+  --color-stone-beige: #E6E1DC;   /* Warm off-white primary text from Immersive UI */
+  --color-heritage-maroon: #4A2C2A; /* Historic rich warm crimson header background */
+  --color-accent: #D48C45;        /* Active element gold accent */
+  --color-hud-bg: rgba(26, 26, 26, 0.85); /* HUD overlay backdrop-blur */
+  --color-panel-bg: rgba(26, 26, 26, 0.95); /* Immersive dark panel surface */
+  
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --animate-pulse-slow: pulse-slow 3s infinite;
+  
+  @keyframes pulse-slow {
+    0%, 100% {
+      opacity: 0.3;
+      transform: scale(0.95);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+  }
+}
+
+/* Custom Base styles and focus rings for keyboard navigation */
+@layer base {
+  body {
+    background-color: var(--color-basalt);
+    color: var(--color-stone-beige);
+    font-family: var(--font-sans);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+  
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+  }
+}
+
+/* Firefox custom scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(212, 140, 69, 0.55) rgba(0, 0, 0, 0.15);
+}
+
+/* Custom scrollbars (Webkit) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 140, 69, 0.55);
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-laterite);
+}
+
+/* Prefers reduced motion overrides */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: scroll !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+  
+  .animate-pulse-slow {
+    animation: none !important;
+  }
+}
+
+/* Hide scrollbar utility for clean horizontal swipe filter rows */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari and Opera */
+}
